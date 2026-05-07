@@ -1,0 +1,32 @@
+/* Custom Styles for Little Star Smart School */
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* Add any specific global styles here. Mostly we used Bootstrap utility classes to keep it clean */
+.btn-primary {
+    transition: all 0.3s;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+ 
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8; 
+}
